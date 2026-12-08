@@ -1,18 +1,25 @@
 ---
 layout: project
-title: Radio CAD Rendering
-description: Advanced CAD Project
+title: Air Conditioning Refrigerant Conversion
+description: Thermodynamic analysis and redesign of an automotive air conditioning system using R-1234yf refrigerant.
 technologies:
-  - Autodesk Fusion
-featured: false   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+  - Engineering Thermodynamics
+  - Microsoft Excel
+  - Thermodynamic Property Tables
+featured: true   # change to true to always show this project on your home page
+image: /assets/images/acsystem.jpg
+imagealt: Diagram of an automotive vapor-compression refrigeration cycle showing the compressor, condenser, expansion valve, and evaporator.
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
 > filler, here to show what a finished page looks like.
 
-For a class, we were asked to CAD a complex object. This design was...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. 
+## Project Overview
+
+As part of MAE 2210: Thermodynamics at Cornell University, I analyzed the conversion of an automobile air conditioning system from R-134a to R-1234yf refrigerant. The objective was to determine how changing the refrigerant affects system performance and component design while maintaining the same cooling capacity and operating temperatures.
+
+This project applied thermodynamic principles to a practical automotive engineering problem, emphasizing energy efficiency, system performance, and mechanical design considerations.
+
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
