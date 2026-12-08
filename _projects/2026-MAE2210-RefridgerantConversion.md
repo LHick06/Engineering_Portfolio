@@ -32,13 +32,22 @@ Both of the refrigeration systems were evaluated under the exact same operating 
 
 The system that we analyzed this conversion on operates using a conventional refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator.
 
-## Part A: Operating Pressure Analysis
+## Part A: Determine the R-1234yf operating pressures 
 
 Using the R-1234yf saturated-temperature property tables, I determined the evaporator and condenser operating pressures. I then calculated the compressor pressure ratio and compared it with the original R-134a system.
 
 ![Part A operating pressure calculations]({{ "/assets/images/PartA.jpeg" | relative_url }})
 
-The conversion resulted in a slightly higher evaporator pressure and a lower condenser pressure, reducing the compressor pressure ratio by approximately 4.09%.
+The conversion resulted in a higher evaporator pressure and a lower condenser pressure, which reduced the compressor pressure ratio by about 4.09%.
+
+## Part B: Determine the four thermodynamic states
+
+For this part, I determined the enthalpy, entropy, specific volume, and phase of the refrigerant at each of the thermodynamic states that the refridgeration cycle goes through.
+
+An important finding I had during this part was that the theoretcial isentropic compressor outlet fell in the two-phase region. This was different from the actual compressor outlet which was a superheated vapor. Finding this required me to apply the refridgerant quality relationships and compressor isentropic efficiency to fully determine the actual discharge enthalpy.
+
+ ![Part B thermodynamic state calculations and temperature-entropy diagram]({{ "/assets/images/PartB.jpeg" | relative_url }})
+
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
