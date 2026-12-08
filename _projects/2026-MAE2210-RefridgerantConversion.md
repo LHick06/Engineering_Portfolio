@@ -11,19 +11,34 @@ image: /assets/images/acsystem.jpg
 imagealt: Diagram of an automotive vapor-compression refrigeration cycle showing the compressor, condenser, expansion valve, and evaporator.
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
-
 ## Project Overview
 
 As part of MAE 2210: Thermodynamics at Cornell University, I analyzed the conversion of an automobile air conditioning system from R-134a to R-1234yf refrigerant. The objective was to determine how changing the refrigerant affects system performance and component design while maintaining the same cooling capacity and operating temperatures.
 
 This project applied thermodynamic principles to a practical automotive engineering problem, emphasizing energy efficiency, system performance, and mechanical design considerations.
 
+## Design Requirements
 
-Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+Both of the refrigeration systems were evaluated under the exact same operating conditions to isolate the effects of changing refrigerants. These operating conditions are as follows:
 
-![Shaded rendering of earlier version]({{ "/assets/images/radio-machine.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
+- Evaporator cooling capacity: 6.50 kW 
+- Evaporator temperature: 5°C 
+- Condenser temperature: 50°C 
+- Compressor isentropic efficiency: 75% 
+- Compressor inlet superheat: 0 K 
+- Condenser outlet subcooling: 0 K 
+- Isenthalpic expansion valve 
+- Steady-state operation
+
+The system that we analyzed this conversion on operates using a conventional refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator.
+
+## Part A: Operating Pressure Analysis
+
+Using the R-1234yf saturated-temperature property tables, I determined the evaporator and condenser operating pressures. I then calculated the compressor pressure ratio and compared it with the original R-134a system.
+
+![Part A operating pressure calculations]({{ "/assets/images/PartA.jpeg" | relative_url }})
+
+The conversion resulted in a slightly higher evaporator pressure and a lower condenser pressure, reducing the compressor pressure ratio by approximately 4.09%.
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
