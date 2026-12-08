@@ -13,9 +13,9 @@ imagealt: Diagram of an automotive vapor-compression refrigeration cycle showing
 
 ## Project Overview
 
-As part of MAE 2210: Thermodynamics at Cornell University, I analyzed the conversion of an automobile air conditioning system from R-134a to R-1234yf refrigerant. The objective was to determine how changing the refrigerant affects system performance and component design while maintaining the same cooling capacity and operating temperatures.
+As part of MAE 2210: Thermodynamics, I was tasked with analyzing the conversion of an automobile air conditioning system from R-134a to R-1234yf refrigerant. The objective was to determine how changing the refrigerant affects system performance and component design while maintaining the same cooling capacity and operating temperatures.
 
-This project applied thermodynamic principles to a practical automotive engineering problem, emphasizing energy efficiency, system performance, and mechanical design considerations.
+This project applied thermodynamic principles to a real world automotive engineering problem, which highlighted concepts such as energy efficiency, system performance, and mechanical design considerations.
 
 ## Design Requirements
 
