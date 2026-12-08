@@ -48,7 +48,19 @@ An important finding I had during this part was that the theoretcial isentropic 
 
  ![Part B thermodynamic state calculations and temperature-entropy diagram]({{ "/assets/images/PartB.jpeg" | relative_url }})
 
+## R-1234yf State Table
 
+The calculated thermodynamic properties solved for in Part B are displayed in the state table below. These properties are organized into the table to be used in later performance calculations. 
+
+![R-1234yf thermodynamic state table and additional refrigerant properties]({{ "/assets/images/StateTable.jpeg" | relative_url }})
+
+ ## Part C: R-1234yf system performance
+
+ Using the therodynamic properties and steady-state energy balances I calculated in previous parts, I determined the performance of the new refridgeration system involving R-1234yf.
+
+ These performance qualities included the refridgeration effect, required refridgerant mass flow rate, compressor power, cooling coefficient of performance (COP), condensor heat rejection, compressor inlet volumetric flow rate.
+
+ ![Part C refrigeration system performance calculations]({{ "/assets/images/PartC.jpeg" | relative_url }})
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
 Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
