@@ -83,3 +83,9 @@ Although, during the redesign, the cooling capacity and operating temperatures r
 Since R-1234yf has a lower refridgeration effect per unit mass, it requires a 33.65% increase in refrigerant mass flow rate to maintain the same cooling capacity. This then results in a 14.62% increase in the required compressor displacement, if we continue to assume the compressor speed and volumetric efficiency remain constant. This change would likely lead to a need for a change in the expansion valves size or calibration due to increased mass flow and different operation pressures
 
 Additionally, the compressor of the redesigned system requires about 10.50% more power, resulting in a 9.48% reduction in cooling COP. Also, the condenser must reject 2.27% more heat, which would require changes to its heat-transfer capacity. These results demonstrate that replacing a refridgerant of a cooling system will likely require many more modifications even if some components stay the same.
+
+## Conclusion
+
+My analysis of this problem deemed that replacing a refridgeration typically cannot be a direct substitution. Although quantities like the cooling capacity and operation temperatures can remain constant, differences in the refridgerant properties can result in changes to compressor displacement, power consumption, and mass flow rate. These differences would be cause more further system changes to its components and settings, not just a simple substitution.
+
+Through this project I was able to develop a better understanding of how thermodynamic properties can influence the mechanical components chosen for specific designs, and how substitutions of those components may alter a significant portion of the system. I also gained experience in applying the theoretcial thermodynamic pricnipals we learned in class to a real life engineering problem.
