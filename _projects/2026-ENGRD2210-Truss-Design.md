@@ -327,13 +327,112 @@ The recalculated buckling results are shown here:
 | DK | 0.076 | 23.17 | 304.54 |
 
 The minimum idealized buckling factor of safety is 3.42 which is still larger than 2.0.
+
+However, 3.42<5.36, so buckling of the end vertical members is the governing constrainst in the simplifies structural analysis.
+
+## Iteration 2: Vertical Deflection
+
+The unit-load method was used again to determine the vertical deflection of the optimized design.
+
+Since the geometry and static determinacy of the truss remained unchanged, the virtual member-force coefficients remained the same.
+
+However, the actual member forces and cross-sectional areas were updated.
+
+The vertical displacement at each joint was also evaluated numerically using the direct stiffness method.
+
+| Bottom Joint | Deflection (mm) | Top Joint | Deflection (mm) |
+|---|---:|---|---:|
+| A | 0 | H | 0.279 |
+| B | 2.463 | I | 2.632 |
+| C | 4.059 | J | 4.118 |
+| D | 4.563 | K | 4.566 |
+| E | 4.059 | L | 4.118 |
+| F | 2.463 | M | 2.632 |
+| G | 0 | N | 0.279 |
+
+## Iteration 2 Evaluation
+
+The second design iteration reduced structural mass by assigning different cross-sectional dimensions to tension and compression members. The tension members were reduced to 25 mm × 25 mm square hollow sections, while the compression and initially zero-force members were reduced to 40 mm × 40 mm sections. Both had a wall thickness of 2 mm.
+
+These changes reduced the total structural mass from 537.57 kg to 238.49 kg, representing a 55.63% reduction. After recalculating the member forces to account for the reduced self-weight, the minimum yielding factor of safety was 5.36, and the minimum idealized buckling factor of safety was 3.42. The maximum calculated vertical deflection increased to 4.566 mm, which remained below the allowable limit of 25 mm. Thus, iteration 2 was also a design that satisfied all of the problem requirements.
+
 ## Final Design Comparison
+
+The second design iteration was selected as the proposed final design because it achieved a large reduction in structural material mass while staying in the design constraints of factor of safety and vertical deflection. 
+
+| Parameter | Iteration 1 | Iteration 2 |
+|---|---:|---:|
+| Structural mass | 537.57 kg | 238.49 kg |
+| Structural self-weight | 5.273 kN | 2.340 kN |
+| Maximum tensile force | 9.353 kN | 8.589 kN |
+| Maximum compressive force | 10.517 kN | 9.652 kN |
+| Minimum yielding FOS | 13.41 | 5.36 |
+| Minimum Euler buckling FOS | 8.81 | 3.42 |
+| Maximum vertical deflection | 2.063 mm | 4.566 mm |
+| Mass reduction | 0% | 55.63% |
+
+### Final Design Requirement Verification
+
+| Requirement | Calculated Result | Model Evaluation |
+|---|---:|---|
+| Span of 12 m | 12 m | Satisfied |
+| Height of 2–3 m | 2.5 m | Satisfied |
+| Width of 2 m | 2 m | Satisfied |
+| Pedestrian load of 30 kN | 30 kN analyzed | Satisfied |
+| Yielding FOS ≥ 2.0 | 5.36 | Satisfied |
+| Euler buckling FOS ≥ 2.0 | 3.42 | Satisfied |
+| Maximum deflection ≤ 25 mm | 4.566 mm | Satisfied |
+| Include member self-weight | Included | Satisfied |
+
+The evaluated requirements were satisfied within the assumptions of the planar truss model.
+
+### Final Member Schedule
+
+The following quantities apply to one longitudinal truss.
+
+| Members | Quantity | Length (m) | Cross Section (mm) |
+|---|---:|---:|---|
+| AB, FG | 2 | 2.000 | 40 × 40 × 2 |
+| BC, EF | 2 | 2.000 | 25 × 25 × 2 |
+| CD, DE | 2 | 2.000 | 25 × 25 × 2 |
+| HI, MN | 2 | 2.000 | 40 × 40 × 2 |
+| IJ, LM | 2 | 2.000 | 40 × 40 × 2 |
+| JK, KL | 2 | 2.000 | 40 × 40 × 2 |
+| AH, GN | 2 | 2.500 | 40 × 40 × 2 |
+| BI, FM | 2 | 2.500 | 40 × 40 × 2 |
+| CJ, EL | 2 | 2.500 | 40 × 40 × 2 |
+| DK | 1 | 2.500 | 40 × 40 × 2 |
+| HB, NF | 2 | 3.202 | 25 × 25 × 2 |
+| IC, ME | 2 | 3.202 | 25 × 25 × 2 |
+| JD, LD | 2 | 3.202 | 25 × 25 × 2 |
+
 
 ## Final Engineering Drawing
 
+![Final Engineering Drawing]({{ "/assets/images/finaldrawing.jpeg" | relative_url }})
+
+
 ## Engineering Recommendations
+
+Based on the structural analysis and comparison of the masses and performance ofthe  two design iterations, the second iteration was selected as the proposed final design. Assigning different, smaller cross-sectional dimension to tension and compression members significantly reduced the structural mass without ocmpromising on factor or safety or maximum deflection.
+
+The govering constraint on this design was buckling in the compression members, rather than material yielding or excessive deflection. Further optimization might include finding how varying dimensions of the compression members according to their internal forces and unsupported lengths could further reduuce material use.
+
+Before implementing the design in a real-world application, additional analysis would be needed to evaluate other areas of interest; such as lateral stability, environmental loading, and fatigue. A three-dimensional model would also provide more insight into the bridges behavior beyond truss analysis.
 
 ## Conclusion
 
+The objective of this project was to develop a lightweight pedestrian truss bridge that would span a 12-meter gorge while satisfying specified strength, stability, and deflection requirements.
+
+A rectangular Pratt truss was selected because of its symmetrical geometry, straightforward structural analysis, and efficient distribution of tensile and compressive forces under the prescribed loading conditions.
+
+The first design used uniform square hollow steel members, and had a total structural mass of 537.57 kg. After evaluating the internal member forces, axial stresses, buckling resistance, and vertical deflection, the design was change to decrease the cross section of members in tension and increase the cross section of members in compression.
+
+The final design reduced the combined mass of the two longitudinal trusses to 238.49 kg, creating a 55.63% reduction from the furst design. The minimum calculated factor of safety was 3.42, and the maximum vertical deflection was 4.566 mm. Both values satisfied the specified requirements within the idealized structural model.
+
+This project demonstrated how structural analysis and iterating on designs can be used to improve design efficiency and material reduction while maintaining structural performance. It also highlighted the importance of considering other yield factors, like buckling, rather than only investigating axial stress when optimizing compression members.
+
+
 ## AI Usage Disclosure
 
+For this project, I used the artificial intelligence to answer questions about how to present my work in Github. I used Copilot to inform and show me how to insert my data into tables, present images that I took seamlessly into my project, and navigate the formatting. I also used Copilot to push my edits from codespace onto the website as well as aid me in inputting repeated equations into excel to shorten calculation times.
