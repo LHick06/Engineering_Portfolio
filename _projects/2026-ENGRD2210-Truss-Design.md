@@ -22,7 +22,7 @@ The initial design uses a symmetrical Pratt truss configuration. Throug structur
 
 The Bridge was designed according to the following constraints
 
-![Design Requirements](/assets/images/designrequirements.jpeg)
+![Design Requirements]({{ "/assets/images/designrequirements.jpeg" | relative_url }})
 
 The pedstrian load the bridge must support was assumed to uniformly distributed across the bridge and transferred equally to the two longitudal trusses.
 
@@ -32,13 +32,13 @@ A rectangular Pratt truss design was selected for the intial design because its 
 
 The bridge consists of two identical longitudal trusses. Each truss contains six panels with a length of 2 meters and a height of 2.5 meters.
 
-![Initial truss geometry](/assets/images/truss-geometry.jpeg)
+![Initial truss geometry]({{ "/assets/images/truss-geometry.jpeg" | relative_url }})
 
 ## Loading Conditions and Free-Body Diagrams
 
-The probelm specificies that the 30kN pedestrian load is distrubuted symmetrically between the two longitudal trusses. Using this information I solved for the load per truss and load on the joints.
+The problem specificies that the 30kN pedestrian load is distrubuted symmetrically between the two longitudal trusses. Using this information I solved for the load per truss and load on the joints.
 
-![Loading Conditions Analysis](/assets/images/loadingconditions.jpeg)
+![Loading Conditions Analysis]({{ "/assets/images/loadingconditions.jpeg" | relative_url }})
 
 The distributed load was converted into equivalent concentrated loads at the bottom joints.
 
@@ -53,33 +53,28 @@ The distributed load was converted into equivalent concentrated loads at the bot
 | G | 1.25 |
 | Total | 15.00 |
 
-![Overall free-body diagram](/assets/images/truss-fbd.jpeg) 
+![Overall free-body diagram]({{ "/assets/images/truss-fbd.jpeg" | relative_url }})
 
 The reaction forces were solved for using the moment around joint a and equilibrium equations
 
 ## Static Determinacy
 
-For a planae truss to be statically determinate, the following relationshio must be satisfied:
+For a planar truss to be statically determinate, the following relationshio must be satisfied:
 
-$$
 m+r=2j
-$$
 
 Where:
 
-- $m$ is the number of members.
-- $r$ is the number of support reactions.
+- m is the number of members.
+- r is the number of support reactions.
 - $j$ is the number of joints.
 
 For the proposed truss:
 
-$$
 25+3=2(14)
-$$
 
-$$
 28=28
-$$
+
 
 The triangulated geometry and support conditions produce a statically determinate planar truss.
 
@@ -91,7 +86,7 @@ Both horizontal and vertical equilibrium equations were applied at each joint to
 
 Due to the symmetry of the truss, only half of the structures joints needed to be analyzed for the uniformly distributed loading. The rest of the forces were mirrored across the vertical centerline through joints D & K.
 
-![Member-Force Analysis](/assets/images/memberforce.jpeg)
+![Member-Force Analysis]({{ "/assets/images/memberforce.jpeg" | relative_url }})
 
 The preliminary member-force results are show below:
 
@@ -115,7 +110,7 @@ The preliminary member-force results are show below:
 
 Structural steel was selected to build this bridge because of its high strength, stiffness, and availability. Square hollow cross sections were selected because they provide a high moment of intertia while reducing material usage.
 
-![Material Selection](/assets/images/materialselection.jpeg)
+![Material Selection]({{ "/assets/images/materialselection.jpeg" | relative_url }})
 
 
 ## Iteration 1: Initial Design
@@ -129,7 +124,7 @@ The selected dimensions were:
 - Wall thickness: 3 mm
 - Inner width: 44 mm
 
-![Initial cross section](/assets/images/initial-cross-section.jpeg)
+![Initial cross section]({{ "/assets/images/initial-cross-section.jpeg" | relative_url }}) 
 
 Structural masses and the corresponding self weights were also solved for. these masses esclude the bridge deck, connections, and transverse bracing.
 
